@@ -16,7 +16,7 @@ Skrip otomasi berbasis Bash untuk mengamankan (*hardening*) dan mengaudit konfig
 
 ## Cara Penggunaan
 
-**Penting:** Pastikan sudah memasang SSH Key (`ssh-copy-id`) ke server sebelum menjalankan skrip agar tidak terkunci saat *PasswordAuthentication* dinonaktifkan.
+**Penting:** Pastikan sudah memasang SSH Key **(`ssh-copy-id`)** ke server sebelum menjalankan skrip agar tidak terkunci saat *PasswordAuthentication* dinonaktifkan.
 
 ---
 
