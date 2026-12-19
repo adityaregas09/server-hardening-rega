@@ -36,8 +36,8 @@ git clone [https://github.com/](https://github.com/)<username>/server-hardening-
 ## Struktur Direktori
 ```text
 server-hardening-rega/
-├── README.md
 ├── LICENSE
+├── README.md
 ├── scripts/
 │   ├── harden.sh             # Skrip utama (menjalankan semua modul)
 │   ├── ssh-harden.sh         # Modul pengamanan SSH
