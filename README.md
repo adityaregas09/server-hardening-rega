@@ -18,18 +18,18 @@ Skrip otomasi berbasis Bash untuk mengamankan (*hardening*) dan mengaudit konfig
 
 **Penting:** Pastikan sudah memasang SSH Key **(`ssh-copy-id`)** ke server sebelum menjalankan skrip agar tidak terkunci saat *PasswordAuthentication* dinonaktifkan.
 
-# 1. Clone repositori
+### 1. Clone repositori
 git clone [https://github.com/](https://github.com/)<username>/server-hardening-rega.git
-cd server-hardening-rega
+**`cd server-hardening-rega`**
 
-# 2. Beri izin eksekusi pada semua skrip
-chmod +x scripts/*.sh
+### 2. Beri izin eksekusi pada semua skrip
+**`chmod +x scripts/*.sh`**
 
-# 3. Jalankan audit awal (sebelum hardening)
-sudo bash scripts/audit.sh
+### 3. Jalankan audit awal (sebelum hardening)
+**`sudo bash scripts/audit.sh`**
 
-# 4. Jalankan proses hardening
-sudo bash scripts/harden.sh
+### 4. Jalankan proses hardening
+**`sudo bash scripts/harden.sh`**
 
 ---
 
