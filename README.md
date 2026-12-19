@@ -37,6 +37,7 @@ git clone [https://github.com/](https://github.com/)<username>/server-hardening-
 ```text
 server-hardening-rega/
 ├── README.md
+├── LICENSE
 ├── scripts/
 │   ├── harden.sh             # Skrip utama (menjalankan semua modul)
 │   ├── ssh-harden.sh         # Modul pengamanan SSH
